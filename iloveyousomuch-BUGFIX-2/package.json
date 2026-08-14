@@ -1,0 +1,13 @@
+{
+  "name": "iloveyousomuch",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "echo Netlify build ready"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^9.1.0",
+    "bcryptjs": "^3.0.2"
+  }
+}
